@@ -30,8 +30,8 @@ img{display:block;max-width:100%}
 .loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:#090b10;transition:opacity .75s var(--ease),visibility .75s}
 .loader.done{opacity:0;visibility:hidden}
 .loader-inner{width:min(340px,calc(100% - 60px))}
-.loader-brand{font-size:clamp(32px,7vw,48px);font-weight:800;letter-spacing:-.09em}
-.loader-brand span{color:var(--accent)}
+.loader-brand{font-size:clamp(27px,6vw,39px);font-weight:800;letter-spacing:.12em}
+.loader-brand{color:var(--accent)}
 .loader-meta{display:flex;justify-content:space-between;margin-top:30px;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
 .loader-track{height:2px;background:#252c38;margin-top:12px;overflow:hidden}
 .loader-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .2s ease}
@@ -39,7 +39,7 @@ img{display:block;max-width:100%}
 .scroll-line{position:fixed;z-index:80;top:0;left:0;height:2px;width:var(--progress);background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 0 16px #b9d1ff55}
 header{position:sticky;top:0;z-index:50;background:rgba(9,11,16,.76);border-bottom:1px solid var(--line);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
 nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:21px;font-weight:800;letter-spacing:-.09em}
+.brand{font-size:17px;font-weight:800;letter-spacing:.12em;color:var(--text)}
 .brand span{color:var(--accent)}
 .navlinks{display:flex;align-items:center;gap:5px}
 .navlinks a{padding:9px 12px;color:var(--muted);font-size:11px;transition:color .25s,background .25s;border-radius:999px}
@@ -111,7 +111,7 @@ section{padding:108px 0;border-top:1px solid var(--line);position:relative}
 .gallery{columns:3 250px;column-gap:14px}
 .gallery figure{break-inside:avoid;margin:0 0 14px;border:1px solid var(--line);background:#11151d;padding:7px;transition:border-color .35s,transform .5s var(--ease)}
 .gallery figure:hover{border-color:#b9d1ff55;transform:translateY(-4px)}
-.gallery img{width:100%;height:auto;object-fit:contain;background:#0b0e14}
+.gallery img{width:100%;height:auto;object-fit:contain;background:#0b0e14}.gallery figure.image-unavailable:after{content:"Image unavailable · check asset path";display:block;padding:24px 10px;text-align:center;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.06em}
 .gallery figcaption{padding:11px 8px 7px;display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:10px}
 .gallery figcaption span:last-child{font:9px "DM Mono",monospace;color:var(--muted)}
 /* Journey and contact */
@@ -139,9 +139,9 @@ footer{padding:28px 0 38px;display:flex;justify-content:space-between;gap:15px;c
 </style>
 </head>
 <body>
-<div class="loader" id="loader" aria-label="Loading portfolio"><div class="loader-inner"><div class="loader-brand">acno<span>.</span></div><div class="loader-meta"><span>Preparing the experience</span><span id="loader-count">00%</span></div><div class="loader-track"><div class="loader-fill" id="loader-fill"></div></div></div></div>
+<div class="loader" id="loader" aria-label="Loading portfolio"><div class="loader-inner"><div class="loader-brand">ACNOABHAY</div><div class="loader-meta"><span>Preparing the experience</span><span id="loader-count">00%</span></div><div class="loader-track"><div class="loader-fill" id="loader-fill"></div></div></div></div>
 <div class="scroll-line" aria-hidden="true"></div>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home">acno<span>.</span></a><button class="menu-btn" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#expertise">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#gallery">Gallery</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Contact ↗</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home" aria-label="ACNOABHAY home">ACNOABHAY</a><button class="menu-btn" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#expertise">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#gallery">Gallery</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Contact ↗</a></div></nav></header>
 <main>
 <div class="wrap hero" id="home">
 <div class="hero-copy hero-enter">
@@ -158,10 +158,10 @@ footer{padding:28px 0 38px;display:flex;justify-content:space-between;gap:15px;c
 <section id="experience"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">03 — Experience & leadership</div><h2 class="section-title">Work across<br>different worlds.</h2></div><p class="section-note">Professional exposure and institutional responsibilities, presented with the details currently available.</p></div><div class="work-list"><div class="work-row reveal"><span class="index">01</span><div><h3>Marketing Head · Sahasathi</h3><p>MSME-registered startup — marketing coordination, promotional communication and supporting brand visibility.</p></div><span class="tag">Startup marketing</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">02</span><div><h3>Digital Marketing & PR Team</h3><p>Experience in digital marketing and public-relations activities.</p></div><span class="tag">Marketing & PR</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">03</span><div><h3>Head · Official Media Team</h3><p>Leading and coordinating official institute media-team activities, including content and media coordination.</p></div><span class="tag">Institutional media</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">04</span><div><h3>Technical Support Team · 1 LU Nextgen Technologies Limited</h3><p>Technical support team experience. Specific systems and responsibilities can be added when confirmed.</p></div><span class="tag">Technical support</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">05</span><div><h3>Copy Dude · Patent-focused company</h3><p>Professional association with a company working in the patent domain; designation and responsibilities to be confirmed.</p></div><span class="tag">Patent domain</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">06</span><div><h3>Organizer · VSS Industry Connect</h3><p>Coordinating a student-guidance webinar initiative connecting engineering students with industry mentors; Episode 01 is themed “From Campus to Corporate”.</p></div><span class="tag">Student guidance</span><span class="out">↗</span></div><div class="work-row reveal"><span class="index">07</span><div><h3>Overall Event Coordinator · CGIT Raipur Alumni Meet 2026</h3><p>Coordinating the student organising team and programme planning for the institute alumni meet.</p></div><span class="tag">Event leadership</span><span class="out">↗</span></div></div></div></section><section id="work"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">04 — Selected work & initiatives</div><h2 class="section-title">Ideas into action.</h2></div><p class="section-note">A selection of the spaces where I learn, build, organise and contribute.</p></div><div class="work-list"><a class="work-row reveal" href="https://github.com/Acnoabhay/a" target="_blank" rel="noopener"><span class="index">01</span><div><h3>Personal portfolio</h3><p>A home for my work, interests and ongoing learning.</p></div><span class="tag">Web development</span><span class="out">↗</span></a><a class="work-row reveal" href="https://github.com/Acnoabhay" target="_blank" rel="noopener"><span class="index">02</span><div><h3>Frontend experiments</h3><p>Web interfaces, personal builds and practical coding projects.</p></div><span class="tag">Development</span><span class="out">↗</span></a><a class="work-row reveal" href="https://www.instagram.com/acnoabhay/" target="_blank" rel="noopener"><span class="index">03</span><div><h3>Creative & campus stories</h3><p>Content, event moments and visual storytelling.</p></div><span class="tag">Media</span><span class="out">↗</span></a><a class="work-row reveal" href="mailto:Acnoabhay@gmail.com"><span class="index">04</span><div><h3>Student community initiatives</h3><p>Coordination, communication and programmes through VSS.</p></div><span class="tag">Community</span><span class="out">↗</span></a></div>
 <div class="community-band reveal"><div><div class="eyebrow">Community — VSS</div><h3>By students.<br>For students.</h3><p>Vidyarthi Seva Sangathan (VSS) is an independent student community at CGIT Raipur. I contribute to its leadership, communication and organising work — supporting student welfare, constructive dialogue, events and opportunities for peer learning. Recent initiatives include the VSS Industry Connect webinar series and campus activities.</p></div><div class="community-meta"><strong>Vidyarthi Seva Sangathan</strong>Student-led · Independent community<br>CGIT Raipur<br><br>Focus areas<br>Student engagement · Guidance<br>Events · Communication · Welfare</div></div></div></section>
 <section id="gallery"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">05 — The visual archive</div><h2 class="section-title">Moments along<br>the way.</h2></div><p class="section-note">A few frames from campus, speaking, events and the people who make the experience memorable.</p></div><div class="gallery">
-<figure class="reveal"><img src="assets/public%20speaking.jpg" alt="Abhay participating in public speaking" loading="lazy"><figcaption><span>Finding my voice</span><span>01</span></figcaption></figure>
-<figure class="reveal"><img src="assets/honoured%20by%20principal%20sir.jpg" alt="Recognition from the college principal" loading="lazy"><figcaption><span>A moment of recognition</span><span>02</span></figcaption></figure>
-<figure class="reveal"><img src="assets/debate.compitition%20college.jpg" alt="College debate competition" loading="lazy"><figcaption><span>Ideas in discussion</span><span>03</span></figcaption></figure>
-<figure class="reveal"><img src="assets/hostel%20debat.jpg" alt="Hostel debate programme" loading="lazy"><figcaption><span>Student voices</span><span>04</span></figcaption></figure>
+<figure class="reveal"><img src="assets/public-speaking.jpg" alt="Abhay participating in public speaking" loading="lazy"><figcaption><span>Finding my voice</span><span>01</span></figcaption></figure>
+<figure class="reveal"><img src="assets/honoured-by-principal.jpg" alt="Recognition from the college principal" loading="lazy"><figcaption><span>A moment of recognition</span><span>02</span></figcaption></figure>
+<figure class="reveal"><img src="assets/debate-competition-college.jpg" alt="College debate competition" loading="lazy"><figcaption><span>Ideas in discussion</span><span>03</span></figcaption></figure>
+<figure class="reveal"><img src="assets/hostel-debate.jpg" alt="Hostel debate programme" loading="lazy"><figcaption><span>Student voices</span><span>04</span></figcaption></figure>
 <figure class="reveal"><img src="assets/campus.jpg" alt="CGIT campus" loading="lazy"><figcaption><span>Campus life</span><span>05</span></figcaption></figure>
 <figure class="reveal"><img src="assets/20261027_194714.jpg" alt="Personal and campus photograph" loading="lazy"><figcaption><span>In the moment</span><span>06</span></figcaption></figure>
 <figure class="reveal"><img src="assets/20261027_194730.jpg" alt="Personal photograph" loading="lazy"><figcaption><span>Everyday frames</span><span>07</span></figcaption></figure>
@@ -189,6 +189,7 @@ const menu=document.querySelector('.menu-btn'),links=document.querySelector('.na
 menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 
+document.querySelectorAll('.gallery img').forEach(img=>{img.addEventListener('error',()=>{img.closest('figure')?.classList.add('image-unavailable');img.remove();},{once:true});});
 const revealEls=document.querySelectorAll('.reveal');
 if('IntersectionObserver'in window&&!reduce){
  const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
